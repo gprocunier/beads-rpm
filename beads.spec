@@ -1,9 +1,9 @@
 %global goipath github.com/steveyegge/beads
-%global go_version 1.26.5
+%global go_version 1.27.3
 %global debug_package %{nil}
 
 Name:           beads
-Version:        1.3.4
+Version:        1.4.0
 Release:        1%{?dist}
 Summary:        Distributed graph issue tracker for AI agents
 License:        MIT
@@ -64,6 +64,9 @@ install -d %{buildroot}%{_datadir}/fish/vendor_completions.d
 %{_datadir}/fish/vendor_completions.d/bd.fish
 
 %changelog
+* Fri Dec 11 2026 Greg Procunier - 1.4.0-1
+- Update to upstream v1.4.0
+
 * Wed Nov 04 2026 Greg Procunier - 1.3.4-1
 - Update to upstream v1.3.4
 
